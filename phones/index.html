@@ -256,6 +256,13 @@ footer a:hover{color:var(--teal-dark)}
 .article p{margin:0 0 15px}
 .article p a{font-weight:700;text-underline-offset:2px}
 .article ol,.article ul{margin:0 0 16px;padding-left:24px;display:grid;gap:8px}
+.article .table-scroll{margin:0 0 20px}
+.article table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.92rem}
+.article table th,.article table td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+.article table thead th{font-family:"Sora",sans-serif;font-size:.84rem;background:var(--surface2)}
+.article table tbody th{font-weight:700}
+.article table tbody tr:last-child th,.article table tbody tr:last-child td{border-bottom:0}
+@media (max-width:620px){.article table{font-size:.76rem}.article table th,.article table td{padding:7px 6px;overflow-wrap:anywhere}}
 .takeaways{background:var(--amber-soft);border-radius:14px;padding:19px 22px;margin:24px 0}
 .takeaways h2{margin:0 0 9px;font-size:1.02rem}
 .takeaways ul{margin:0;padding-left:20px;display:grid;gap:6px}
@@ -391,6 +398,17 @@ a.read-link{text-decoration:none}
 .cat-head{margin:26px 0 6px}.cat-head h1{font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:800;margin-bottom:8px}
 .cat-head p{color:var(--muted);font-size:1.05rem;margin:0 0 20px}
 .faq{margin-top:32px}
+.quick{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:18px 0}
+.quick h2{font-size:1.05rem;margin:0 0 8px}
+.quick ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.tbl-wrap{overflow-x:auto;margin:18px 0;border:1px solid var(--line);border-radius:12px}
+.cmp{border-collapse:collapse;width:100%;font-size:.95rem;min-width:480px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.cmp thead th{background:var(--surface);font-weight:800}
+.cmp tbody tr:last-child td{border-bottom:0}
+.author-box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-top:28px}
+.author-box p{margin:0;color:var(--muted)}
+.author-box a{color:var(--teal-dark);font-weight:700;text-decoration:none}.author-box a:hover{text-decoration:underline}
 .faq h2{font-size:1.3rem;margin:0}
 .ask-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:32px}
 .ask-box h2{font-size:1.3rem;margin:0 0 6px}
@@ -466,7 +484,7 @@ a.read-link{text-decoration:none}
   <div class="wrap foot-in">
     <span>© 2026 ByteWise · Edited by Noman · 3 new tips every day</span>
     <nav aria-label="Footer">
-      <a href="/#latest">Latest</a><a href="/#plan">Publishing rhythm</a><a href="#top">Back to top</a><a href="/privacy-policy/">Privacy Policy</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+      <a href="/#latest">Latest</a><a href="/#plan">Publishing rhythm</a><a href="#top">Back to top</a><a href="/privacy-policy/">Privacy Policy</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/editorial-policy/">Editorial Policy</a>
     </nav>
   </div>
 </footer>
