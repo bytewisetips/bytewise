@@ -1,0 +1,4 @@
+Contact: mailto:trykns.again@gmail.com
+Expires: 2027-12-10T00:00:00Z
+Preferred-Languages: en
+Canonical: https://bytewisetips.com/.well-known/security.txt
